@@ -1,0 +1,96 @@
+:root {
+  --bg: #050910;
+  --panel: #07111d;
+  --line: rgba(132, 231, 255, 0.16);
+  --text-strong: #f1fbff;
+  --text: #d2e2e8;
+  --text-soft: #9fb7c1;
+  --muted: #6f8792;
+  --cyan: #4cc9f0;
+  --green: #7befb2;
+  --amber: #f6c177;
+  --display: 'Microsoft YaHei', '微软雅黑', 'Microsoft YaHei UI', sans-serif;
+  --body: 'Microsoft YaHei', '微软雅黑', 'Microsoft YaHei UI', sans-serif;
+  --mono: 'Microsoft YaHei', '微软雅黑', 'Microsoft YaHei UI', sans-serif;
+
+  color: var(--text);
+  background: var(--bg);
+  font-family: var(--body);
+  font-size: 16px;
+  font-synthesis: none;
+  letter-spacing: 0;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  min-height: 100%;
+  background:
+    radial-gradient(circle at 16% -8%, rgba(76, 201, 240, 0.2), transparent 34%),
+    radial-gradient(circle at 82% 8%, rgba(123, 239, 178, 0.16), transparent 32%),
+    linear-gradient(180deg, #07111e 0%, var(--bg) 48%, #020509 100%);
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 3px;
+}
+
+button {
+  border-radius: 0;
+}
+
+a {
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+}
+
+::selection {
+  background: rgba(76, 201, 240, 0.34);
+  color: white;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.04);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(129, 231, 255, 0.24);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

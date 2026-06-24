@@ -1,0 +1,15 @@
+{
+  "mode": "remote",
+  "frontendPort": 5175,
+  "localBackendPort": 8000,
+  "localTunnelPort": 18000,
+  "remoteBackendPort": 8000,
+  "ssh": {
+    "host": "your.server.host",
+    "port": 22,
+    "user": "root",
+    "keyPath": "",
+    "remoteProject": "/root/autodl-tmp/FractalForensics-main",
+    "remotePython": "/root/miniconda3/bin/python"
+  }
+}

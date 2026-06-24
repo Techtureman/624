@@ -1,0 +1,5 @@
+config/connection.json
+logs/
+frontend/dist/
+frontend/node_modules/
+backend_export/__pycache__/
